@@ -220,7 +220,7 @@ Louder Raspberry Pi Media Center is a top-of-the-range model that uses modern, h
 |----|----|
 | <img width="1707" height="1241" alt="image" src="https://github.com/user-attachments/assets/c3ac5ac5-5a39-48e0-97df-07f8b04368ea" /> | <img width="1710" height="1222" alt="image" src="https://github.com/user-attachments/assets/ab41430d-effd-416b-b02f-6d5448cf2df6" /> | 
 
-Louder Raspberry Pi Hat drops the USB-PD in favor of an external power supply up to 28V (as opposed to 20V over PD) and has a step-down converter onboard to deliver 5V to the Pi, so you need only a single power source for everything. Otherwise, it delivers audio through the same highly capable DAC, capable of driving large speakers or tearing apart small ones.
+Louder Raspberry Pi Hat drops the USB-PD in favor of an external power supply up to 28V (24V for [rev G](/hardware/CHANGELOG.md) boards, as opposed to 20V over PD) and has a step-down converter onboard to deliver 5V to the Pi, so you need only a single power source for everything. Otherwise, it delivers audio through the same highly capable DAC, capable of driving large speakers or tearing apart small ones.
 
 **Hat Variants:**
 - **1X**: Single [TAS5805M](https://www.ti.com/product/TAS5805M) DAC for stereo output (2.0)
@@ -692,7 +692,7 @@ Both DACs (primary at 0x2d, secondary at 0x2e) are configured via the device tre
 
 ## Hardware
 
-Please visit the [hardware](/hardware/) section for board schematics and PCB designs. Note that PCBs are shared as multi-layer PDFs as well as Gerber archives.
+Please visit the [hardware](/hardware/) section for board schematics and PCB designs. Note that PCBs are shared as multi-layer PDFs as well as Gerber archives. Changes between board revisions are listed in the [hardware changelog](/hardware/CHANGELOG.md).
 
 ### HiFi Raspberry Pi Media Center
 
